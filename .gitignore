@@ -5,16 +5,16 @@ __pycache__/
 *.pyd
 *.log
 
-# Virtual env
+# Virtual env Venv 관련
 .venv/
 venv/
 
-# OS/Editor
+# OS/Editor 운영체제
 .DS_Store
 .vscode/
 
 # Streamlit
 .streamlit/secrets.toml
 
-# Test cache
+# Test cache 캐시
 .pytest_cache/
